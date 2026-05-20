@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:gravity="center"
+    android:background="#FFFFFF">
+    <TextView android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Receive Bitcoin"
+        android:textSize="24sp"
+        android:textStyle="bold" />
+    <TextView android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Scan QR to receive"
+        android:textSize="14sp"
+        android:textColor="#888888"
+        android:layout_marginTop="8dp" />
+    <ImageView android:id="@+id/qrCodeImage"
+        android:layout_width="280dp"
+        android:layout_height="280dp"
+        android:layout_marginTop="24dp"
+        android:padding="8dp" />
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        app:cardCornerRadius="8dp">
+        <TextView android:id="@+id/receiveAddressText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="16dp"
+            android:text="Loading..."
+            android:textSize="12sp"
+            android:fontFamily="monospace"
+            android:gravity="center" />
+    </com.google.android.material.card.MaterialCardView>
+    <Button android:id="@+id/copyReceiveAddressBtn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Copy Address"
+        android:layout_marginTop="12dp"
+        style="@style/Widget.Material3.Button.Tonal" />
+</LinearLayout>

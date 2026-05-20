@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Bitcoin Flash Wallet</string>
+    <string-array name="send_modes">
+        <item>Single Recipient</item>
+        <item>Batch (Multiple)</item>
+        <item>Bump Fee (RBF)</item>
+    </string-array>
+</resources>

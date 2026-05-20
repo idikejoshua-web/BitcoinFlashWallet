@@ -1,0 +1,33 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'com.flashwallet'
+    compileSdk 34
+    defaultConfig {
+        applicationId "com.flashwallet"
+        minSdk 24
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+        multiDexEnabled true
+    }
+    buildTypes { debug { debuggable true } }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_11
+        targetCompatibility JavaVersion.VERSION_11
+    }
+    packagingOptions {
+        pickFirst 'lib/armeabi-v7a/libscrypt.so'
+        pickFirst 'lib/arm64-v8a/libscrypt.so'
+        pickFirst 'lib/x86/libscrypt.so'
+        pickFirst 'lib/x86_64/libscrypt.so'
+    }
+}
+dependencies {
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+    implementation 'com.google.android.material:material:1.11.0'
+    implementation 'androidx.multidex:multidex:2.0.1'
+    implementation 'org.bitcoinj:bitcoinj-core:0.15.10'
+    implementation 'com.google.zxing:core:3.5.3'
+    implementation 'com.journeyapps:zxing-android-embedded:4.3.0'
+    implementation 'com.squareup.okhttp3:okhttp:4.12.0'
+}
