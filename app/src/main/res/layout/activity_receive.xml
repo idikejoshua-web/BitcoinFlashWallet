@@ -18,10 +18,8 @@
         android:textColor="#888888"
         android:layout_marginTop="8dp" />
     <ImageView android:id="@+id/qrCodeImage"
-        android:layout_width="280dp"
-        android:layout_height="280dp"
-        android:layout_marginTop="24dp"
-        android:padding="8dp" />
+        android:layout_width="280dp" android:layout_height="280dp"
+        android:layout_marginTop="24dp" android:padding="8dp" />
     <com.google.android.material.card.MaterialCardView
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
