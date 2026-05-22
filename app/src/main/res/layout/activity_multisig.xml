@@ -75,3 +75,5 @@
         </com.google.android.material.card.MaterialCardView>
     </LinearLayout>
 </ScrollView>
+<!-- Make sure this attribute is inside the VERY FIRST layout tag -->
+xmlns:app="http://schemas.android.com/apk/res-auto"
